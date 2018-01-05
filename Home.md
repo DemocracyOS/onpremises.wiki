@@ -1,24 +1,14 @@
-=Installer DemocracyOS=
-[[File:democracy-os.png|thumb|DemocracyOS.]] 
-{{#evt:
-service=youtube
-|id=https://www.youtube.com/watch?v=p2RFacVkjDg
-|dimensions=480|480x320|x320
-|alignment=inline
-}}
-
-=L'installation se passe sur GNU/Linux exclusivement=
+# Installer DemocracyOS
+## L'installation se passe sur GNU/Linux exclusivement
  Source : http://democracyos.eu
  Source : http://democracyos.eu/docs-fr/doc/2016/09/22/installation.html#installation
-
  Contacter DemocracyOS avec le mail contact@democracyos.eu
 
-=Installer Democracy Os sur une machine virtuelle avec onpremises=
+# Installer Democracy Os sur une machine virtuelle avec onpremises
  Question : https://github.com/DemocracyOS/democracyos/issues/1468#issuecomment-344602204
  Solution : https://github.com/DemocracyOS/onpremises
- En français : https://translate.googleusercontent.com/translate_c?depth=1&hl=en&rurl=translate.google.com&sl=auto&sp=nmt4&tl=fr&u=https://github.com/DemocracyOS/onpremises&usg=ALkJrhjOHMR7BLXTJlNu9t_bzuWwVRZ3ig
 
-==Exemple d'installation de Democracy Os pour une machine virtuelle sous Debian 9 Stretch==
+## Exemple d'installation de Democracy Os pour une machine virtuelle sous Debian 9 Stretch
  Installer Ansible 2.1.0.0 ou supérieur.
  La source PPA pour Debian 9 Stretch est la même que pour Ubuntu.
 
