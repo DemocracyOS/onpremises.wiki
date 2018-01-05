@@ -54,26 +54,26 @@ Solution : https://github.com/DemocracyOS/onpremises
  Voir si la commande suivante apporte des informations complémentaires
  man ansible pour plus d'informations sur le paramètre -p ./roles
 
- # Je lance la commande sans définir de roles.
- # A suivre si il ne faut pas tout de même le configurer.
+ Info : Je lance la commande sans définir de roles.
+ Info : A suivre si il ne faut pas tout de même le configurer.
 
 ===Lancer le clonage===
 ====Créer le fichier requirements.yml dans le dossier user====
 =====Fichier requirements.yml=====
- # requirements.yml
+ Info : requirements.yml
  
- # Depuis le serveur galaxy
+ Info : Depuis le serveur galaxy
  - src: yatesr.timezone
  
- # Faut t'il vraiment doubler avec les dépôts de github ?
- # Je commente les dépôts dans le format final. Si besoin décommenter pour github.
- # from github
- # - src: https://github.com/bennojoy/nginx
+ Info : Faut t'il vraiment doubler avec les dépôts de github ?
+ Info : Je commente les dépôts dans le format final. Si besoin décommenter pour github.
+ Info : from github
+ Info : - src: https://github.com/bennojoy/nginx
  
- # from github, overriding the name and specifying a specific tag
+ Info : from github, overriding the name and specifying a specific tag
  #- src: https://github.com/bennojoy/nginx
- #  version: master
- #  name: nginx_role
+ Info :  version: master
+ Info :  name: nginx_role
  
  ## Je part du principe que les dépôts présentés ci-dessous sont des exemples obsolètes.
  ## from a webserver, where the role is packaged in a tar.gz
@@ -173,15 +173,15 @@ Solution : https://github.com/DemocracyOS/onpremises
  Facultatif.
  Voir le tutoriel de Digital Océan pour la création et la gestion d'une clé SSH : https://www.digitalocean.com/community/tutorials/how-to-use-ssh-keys-with-digitalocean-droplets
 #####Créer une clé SSH
- # Lancer la commande suivante pour générer une clé SSH.
- # La commande est lancée avec le simple utilisateur sans droits supplémentaires.
+ Info : Lancer la commande suivante pour générer une clé SSH.
+ Info : La commande est lancée avec le simple utilisateur sans droits supplémentaires.
  ssh-keygen -b 4096
 
- # Répondre aux questions suivantes.
+ Info : Répondre aux questions suivantes.
  Generating public/private rsa key pair.
- # Changer éventuellement la localisation de la clé SSH, les dossiers doivent exister.
+ Info : Changer éventuellement la localisation de la clé SSH, les dossiers doivent exister.
  Enter file in which to save the key (/home/zencool/.ssh/id_rsa): /home/zencool/.ssh/id_rsa/DropletDigitalOcean
- # Ajouter une passe phrase facultative.
+ Info : Ajouter une passe phrase facultative.
  Enter passphrase (empty for no passphrase): 
  Enter same passphrase again: 
  Your identification has been saved in /home/zencool/.ssh/id_rsa/DropletDigitalOcean.
@@ -189,10 +189,10 @@ Solution : https://github.com/DemocracyOS/onpremises
  The key fingerprint is:
  SHA256:TzTV6l6VVcGw59IpwB7WouNHqInGO4EO6XlkolNzcQA zencool@debian
 
- # Lire et afficher la clé publique avec la commande suivante ou directement en ouvrant le fichier .pub depuis un bloc notes.
+ Info : Lire et afficher la clé publique avec la commande suivante ou directement en ouvrant le fichier .pub depuis un bloc notes.
  cat /home/user/.ssh/id_rsa
 
- # Lire et afficher la clé publique.
+ Info : Lire et afficher la clé publique.
  cat /home/zencool/.ssh/id_rsa/DropletDigitalOcean.pub
  ssh-rsa AAAAB3NzaC1yc2EAAAADAQABAAACAQC5TRoYeqjfqW3+Es1t72vrQkK8ir3/hU8aNrp3sWGBZ8WJPIdpORG6i5Ke7y7yXCqsdRn9qoOM5zZcdmAoMqIc4XUsxwkAOz2cd2QXqzHf6QDJRSK4bg6RoIuhLE4GvWe6YNbuLaH56gw1uUlEH8SQFn7rEgiK1B01wTIUdfDMkZughzH1F5ou7axdKJ8/XjP+zQwg0r+xi4bRwdbvoLmmMm/CKGsqvA5NP/OALvcp2aNonvRZLvjb7ryZtVCeYkjcmlLm93tLsdMY42fQ36bD/4QfHtoVqb76XBxT1lQMf39tWg4441tyDy4XzHiST06GhbrbBw0lVymp4a37ZmRuMJ2tHy5L1RvJ7Maa8F5gzQ6NFea8N0r18uStPz4+qjD7i0ZPmxFMYwgsoFCHuITdU6cmXBeYQQARwqFj741RErBIK7SUC64X4AT/ZrdH2KNo8o7Ma+Cn7CmqIsMt9PZYbxvbmcyPkTNzsqgYTFGGEfS1dDgJxo6Ayined1kBMH4PuSGjOIrxGZD+KE1f3Q8+4XZr3PBWC4BfrDj3OW/AJzGF8XuysxRorDJ8VN2lPor2uEYaqDp38Rg+ZDa0TBIaovUjSodOUV3OF5ER0SxCxy23Vzy0s8hwR60/xseIlffDkl+Mk3IgHqtzulITWX4tDqUREYWBXIz3QD2+1z1m5Q== zencool@debian
 
@@ -264,35 +264,35 @@ Solution : https://github.com/DemocracyOS/onpremises
     List of Behavioral Inventory Parameters
     Non-SSH connection types
 
- # Source : http://docs.ansible.com/ansible/latest/intro_inventory.html
- # En français : http://translate.google.com/translate?hl=en&sl=auto&tl=fr&u=http%3A%2F%2Fdocs.ansible.com%2Fansible%2Flatest%2Fintro_inventory.html&sandbox=1
+ Info : Source : http://docs.ansible.com/ansible/latest/intro_inventory.html
+ Info : En français : http://translate.google.com/translate?hl=en&sl=auto&tl=fr&u=http%3A%2F%2Fdocs.ansible.com%2Fansible%2Flatest%2Fintro_inventory.html&sandbox=1
 
 ####Exemple
  Utiliser comme  inventories/example et inventories/example.yml.
- # Les noms de fichiers doivent être les mêmes que votre environnement : inventories/staging and inventories/staging.yml.
- # Je change le nom de fichier par le hostname (???!!!)
+ Info : Les noms de fichiers doivent être les mêmes que votre environnement : inventories/staging and inventories/staging.yml.
+ Info : Je change le nom de fichier par le hostname (???!!!)
 
  [host]
- # Here you have to put all the necessary data to connect to your server
- # more info: http://docs.ansible.com/ansible/intro_inventory.html
+ Info : Here you have to put all the necessary data to connect to your server
+ Info : more info: http://docs.ansible.com/ansible/intro_inventory.html
  localhost
  
  [host:vars]
  ENV=example
  
- # (required) is the location of the configuration file
+ Info : (required) is the location of the configuration file
  inventory_env=example
  ## inventories/example
  ## Source : https://github.com/DemocracyOS/onpremises/blob/master/inventories/example
 
  ---
  -
-  # Here you can override all the variables that are used on playbook.yml
+  Info : Here you can override all the variables that are used on playbook.yml
   hostDest: /usr/src
  
-  # Here you can put all the configuration variables for DemocracyOS
-  # You can set any of the values listed here:
-  #   http://docs.democracyos.org/configuration.html
+  Info : Here you can put all the configuration variables for DemocracyOS
+  Info : You can set any of the values listed here:
+  Info :   http://docs.democracyos.org/configuration.html
   democracyos:
  ORGANIZATION_NAME: 'DemocracyOS Example'
  ## inventories/example.yml
@@ -310,22 +310,22 @@ Solution : https://github.com/DemocracyOS/onpremises
 ##Gérer la machine virtuelle
  Inside your VM, you can run the following commands:
 
- # Deploy a new Docker image
+ Info : Deploy a new Docker image
  docker pull democracyos/democracyos:latest && docker-compose -f /usr/src/docker-compose.yml restart -d
 
- # See the logs
+ Info : See the logs
  docker-compose -f /usr/src/docker-compose.yml logs --follow
 
- # View all the services running
+ Info : View all the services running
  docker-compose -f /usr/src/docker-compose.yml ps
 
- # Connect to the running MongoDb console
+ Info : Connect to the running MongoDb console
  docker exec -it src_mongo_1 mongo democracyos-staging
 
- # Connect to the image running DemocracyOS
+ Info : Connect to the image running DemocracyOS
  docker exec -it src_app_1 bash
 
- # Scale the number of DemocracyOS instances running
+ Info : Scale the number of DemocracyOS instances running
  docker-compose -f /usr/src/docker-compose.yml scale app=3
 
 ##MongoDB Backups
@@ -336,14 +336,7 @@ If you're running on staging or production environment, everyday at 23:59 a dump
 
 #Bibliographie
  Coté France, l'équipe de Democracy OS n'a pas encore pu tester la version OnPremises / Ansible de DemocracyOS.
- Leur déploiement est généralement fait manuellement sur serveur Linux ou automatiquement via des services cloud type Heroku. 
+ Leur déploiement est généralement fait manuellement sur serveur Linux ou automatiquement via des services cloud type Heroku.
 
  Pour un support sur OnPremises, utiliser la chaîne Gitter de DemocracyOS : 
  https://gitter.im/DemocracyOS/democracyos
-
- Votre travail effectué sur Vision du web nous intéresse beaucoup et nous serions ravis de suivre l'évolution de cette documentation.
-
- Alain Buchotte
- Democracy OS France
- moustachu@democracyos.eu
- 06 12 55 01 71
