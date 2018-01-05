@@ -340,3 +340,5 @@ If you're running on staging or production environment, everyday at 23:59 a dump
 
  Pour un support sur OnPremises, utiliser la chaîne Gitter de DemocracyOS : 
  https://gitter.im/DemocracyOS/democracyos
+
+French source : https://www.visionduweb.eu/wiki/index.php?title=Installer_DemocracyOS
